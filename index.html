@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#ff6ec7,#ff9a9e,#fad0c4);
+background-size:300% 300%;
+animation:bg 10s infinite alternate;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+min-height:100vh;
+overflow:hidden;
+padding:20px;
+
+}
+
+@keyframes bg{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.card{
+
+width:100%;
+max-width:360px;
+background:white;
+border-radius:25px;
+padding:25px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+position:relative;
+z-index:10;
+
+}
+
+.photo{
+
+width:180px;
+height:180px;
+margin:auto;
+border-radius:50%;
+overflow:hidden;
+border:6px solid hotpink;
+box-shadow:0 10px 25px rgba(255,0,120,.4);
+
+}
+
+.photo img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+h1{
+
+margin-top:20px;
+font-size:32px;
+color:#ff2d75;
+
+}
+
+h2{
+
+margin:10px 0;
+font-size:20px;
+color:#444;
+
+}
+
+p{
+
+font-size:15px;
+line-height:1.7;
+color:#666;
+margin-top:10px;
+
+}
+
+button{
+
+margin-top:20px;
+padding:13px 28px;
+font-size:16px;
+border:none;
+background:#ff2d75;
+color:white;
+border-radius:50px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+.balloon{
+
+position:absolute;
+bottom:-150px;
+font-size:55px;
+animation:float linear infinite;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(-120vh);
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="photo">
+
+<!-- Replace photo.jpg with your photo -->
+<img src="photo.jpg" alt="Birthday Photo">
+
+</div>
+
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<h2>My friend ❤️</h2>
+
+<p>
+Happy Birthday, Aayusha 💗 Malai aaila pane trust laxaina ke temro birthday ma hame sangai xainam. I really miss all our random talks, laughs, and the time we used to spend together. I hope you're enjoying your new place and doing well in your studies. Just know that no matter how far we are, you'll always be one of my favorite people. Wishing you lots of happiness, success, good health, and all the love you deserve. Can't wait until we meet again. Have the best birthday ever! Love you and miss you so much. LOVE YOU
+Enjoy your special day!
+🥳💖🎉
+
+</p>
+
+<button onclick="celebrate()">Celebrate 🎉</button>
+
+</div>
+
+<div class="balloon" style="left:5%;animation-duration:10s;">🎈</div>
+<div class="balloon" style="left:20%;animation-duration:8s;">🎈</div>
+<div class="balloon" style="left:40%;animation-duration:11s;">🎈</div>
+<div class="balloon" style="left:60%;animation-duration:9s;">🎈</div>
+<div class="balloon" style="left:80%;animation-duration:12s;">🎈</div>
+<div class="balloon" style="left:95%;animation-duration:10s;">🎈</div>
+
+<!-- Optional Music -->
+<!--
+<audio autoplay loop>
+<source src="birthday.mp3" type="audio/mpeg">
+</audio>
+-->
+
+<script>
+
+function celebrate(){
+
+confetti({
+particleCount:200,
+spread:180,
+origin:{y:.6}
+});
+
+}
+
+setInterval(()=>{
+
+confetti({
+particleCount:6,
+spread:70,
+origin:{
+x:Math.random(),
+y:0
+}
+});
+
+},350);
+
+</script>
+
+</body>
+</html>
